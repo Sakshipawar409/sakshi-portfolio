@@ -1,0 +1,20 @@
+[
+
+  {
+    "name": "Book Barter System",
+    "type": "Web Based Platform",
+    "description": "Developed a web-based platform for users to exchange books, featuring user registration, login/signup, and personalized dashboards for managing book listings and trades.",
+    "date": "Nov 2025",
+    "image": "./assets/BookbarterSystem.png",
+    "link": "https://github.com/Sakshipawar409/Book-Barter-System"
+  },
+  {
+    "name": "Student Activity Tracker",
+    "type": "Web Based Platform",
+    "description": "Developed a full-stack web application with role-based dashboards to manage student activities, including attendance, assignments, exams, events, and grading.",
+    "date": "May 2025",
+    "image": "./assets/EduTrack.png",
+    "link": "https://github.com/Sakshipawar409/SAT4"
+  }
+  
+]
