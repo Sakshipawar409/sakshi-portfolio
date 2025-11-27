@@ -30,11 +30,17 @@ return (
             <h2 className="text-2xl font-semibold mb-4">Projects</h2>
             <ul className="list-disc list-inside space-y-3">
                 <li>
-                    <strong>Phishing Detector System</strong> (Jan–Apr 2025): Built a system using ML & FastAPI achieving 97% accuracy. Includes Chrome extension, Flask backend, and Firebase auth.
+                    <strong>Book Barter System</strong> (Nov 2025): 
+Developed a web-based platform for users to exchange books, featuring user registration, login/signup, and
+personalized dashboards for managing book listings and trades.
+
                 </li>
                 <li>
-                    <strong>Aahar</strong> (Oct 2023): Health platform with BMI tracker, Voice Journal, and Health Bot using React, JS, CSS, Firebase.
+                    <strong>Student Activity Tracker & Information System</strong> (Apr 2025): 
+Developed a full-stack web application with role-based dashboards to manage student activities, including
+attendance, assignments, exams, events, and grading.
                 </li>
+                
             </ul>
         </section>
 
@@ -76,13 +82,7 @@ duration: 1st to Final Year)</li>
             </ul>
         </section>
 
-        <section className="mb-10">
-            <h2 className="text-2xl font-semibold mb-4">Extra Curricular Activities</h2>
-            <ul className="list-disc list-inside space-y-2">
-                <li>Volunteered at ICCC 2025 – supported logistics for technical paper events</li>
-                <li>Trained Hindustani classical vocalist – cleared Gandharva Mahavidyalaya Level 5 (Madhyama Purna)</li>
-            </ul>
-        </section>
+        
 
         <div className="text-center mt-10">
             <a
